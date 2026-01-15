@@ -1,0 +1,5 @@
+{
+  "name": "InstaStats Analyzer",
+  "description": "A comprehensive dashboard to visualize and analyze Instagram chat statistics from parsed text reports. Features data aggregation, participant comparison, and detailed filtering.",
+  "requestFramePermissions": []
+}
